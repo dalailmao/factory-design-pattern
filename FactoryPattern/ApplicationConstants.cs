@@ -6,7 +6,8 @@
         {
             Bike,
             Sedan,
-            SuperCar
+            SuperCar,
+            SuperBike
         }
     }
 }
